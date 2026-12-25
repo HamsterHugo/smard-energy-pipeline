@@ -10,17 +10,17 @@ const DATA_START_DATE = '2015-01-01';
 const NUCLEAR_END_DATE = '2023-04-16';
 
 const GENERATION_SOURCES = [
-    { key: 'Photovoltaik', color: '#EF9F27' },
-    { key: 'Wind Onshore', color: '#1D9E75' },
-    { key: 'Wind Offshore', color: '#185FA5' },
-    { key: 'Biomasse', color: '#6DBE45' },
-    { key: 'Wasserkraft', color: '#45B8D8' },
-    { key: 'Pumpspeicher', color: '#9B59B6' },
-    { key: 'Sonstige Erneuerbare', color: '#A8D8A8' },
-    { key: 'Erdgas', color: '#E67E22' },
-    { key: 'Steinkohle', color: '#7F8C8D' },
-    { key: 'Braunkohle', color: '#8B4513' },
-    { key: 'Sonstige Konventionelle', color: '#BDC3C7' },
+    { key: 'Photovoltaik', color: '#F7FF00' },
+    { key: 'Wind Onshore', color: '#3A8FFF' },
+    { key: 'Wind Offshore', color: '#3A4EFF' },
+    { key: 'Biomasse', color: '#03C03C' },
+    { key: 'Wasserkraft', color: '#1164B4' },
+    { key: 'Pumpspeicher', color: '#00009C' },
+    { key: 'Sonstige Erneuerbare', color: '#004225' },
+    { key: 'Erdgas', color: '#808080' },
+    { key: 'Steinkohle', color: '#414141' },
+    { key: 'Braunkohle', color: '#704214' },
+    { key: 'Sonstige Konventionelle', color: '#696969' },
 ];
 const NUCLEAR_SOURCE = { key: 'Kernenergie', color: '#FF6B6B' };
 
