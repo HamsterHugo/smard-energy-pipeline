@@ -139,6 +139,7 @@ pip install -r requirements.txt
 
 Now, you can download and preprocess the timeseries data from SMARD.de by using the script `main.py`. Here is a list of all valid commands:
 
+* ``python main.py update``: Downloads all needed data for the dashboard and does the preprocessing in one go.
 * ``python main.py historical <category> <subcategory>``: Searches for the missing data of the given category and subcategory on your local disk and fetches them if needed.
 * ``python main.py historical <category> all``: Searches for all missing data of all subcategories of the given category on your local disk and fetches them if needed.
 * ``python main.py historical combine``: Combine all historical data from the merged timeseries to one table. Notice that nuclear energy and the market price are excluded. This is due to the fact that there are no data available for some time period (after 15th April 2023 for nuclear energy and before 1st October 2018 for market price).
@@ -156,6 +157,8 @@ Replace `<category>` and `<subcategory>` with the names of the desired category 
 | Stromverbrauch | Gesamt (Netzlast), Residuallast, Pumpspeicher |
 | Marktpreis | Deutschland-Luxemburg, Anrainer DE-LU, Belgien, Norwegen 2, Österreich, Dänemark 1, Dänemark 2, Frankreich, Italien (Nord), Niederlande, Polen 1, Polen 2, Schweiz, Slowenien, Tschechien, Ungarn |
 | Prognostizierte Erzeugung | Offshore, Onshore, Photovoltaik, Sonstige, Wind und Photovoltaik, Gesamt |
+
+ℹ️ **Notice:** You can download and preprocess all needed files by using the command `python main.py update` in one go but this will take maybe very long.
 
 For the dashboard you need all subcategories of `Stromerzeugung`. From the category `Stromverbrauch` you just need `Gesamt (Netzlast)` and `Residuallast`. For the category `Marktpreis` you only need `Deutschland-Luxemburg`. You can fetch the data with a command (`python main.py historical <category> <subcategory>`) for each category-subcategory pair or you can download all subcategories for one category at once with the command `python main.py historical <category> all`.
 
